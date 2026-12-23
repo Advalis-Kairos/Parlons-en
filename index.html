@@ -94,8 +94,8 @@ section{padding-top:48px;padding-bottom:48px}.stage{padding-left:0}.founder{grid
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 .hero2{position:relative;overflow:hidden}
-.hero2-photo{position:absolute;top:0;right:0;bottom:0;width:54%;z-index:0}
-.hero2-photo img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 42%);mask-image:linear-gradient(to right,transparent 0,#000 42%)}
+.hero2-photo{position:absolute;top:0;right:0;bottom:0;width:58%;z-index:0}
+.hero2-photo img{width:100%;height:100%;object-fit:cover;object-position:right center;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 20%);mask-image:linear-gradient(to right,transparent 0,#000 20%)}
 .hero2-in{position:relative;z-index:1;min-height:640px;display:flex;align-items:center;padding-top:64px;padding-bottom:64px}
 .hero2-text{max-width:560px}
 .vid{position:absolute;left:30%;bottom:44px;display:flex;align-items:center;gap:14px;background:var(--ivory);padding:12px 22px 12px 12px;border-radius:999px;box-shadow:0 10px 30px rgba(31,47,77,.16);font-size:15px;line-height:1.3}
@@ -104,11 +104,11 @@ section{padding-top:48px;padding-bottom:48px}.stage{padding-left:0}.founder{grid
 .arch{margin:0;position:relative}
 .arch::before{content:"";position:absolute;inset:20px -20px -20px 20px;border:2px solid var(--gold);border-radius:999px 999px 30px 30px}
 .arch img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 30px 30px}
-@media(max-width:860px){
-.hero2-photo{position:relative;width:100%;height:300px}
-.hero2-photo img{-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent);mask-image:linear-gradient(to bottom,#000 55%,transparent)}
-.vid{left:20px;bottom:30px}.hero2-in{min-height:0;padding-top:8px;padding-bottom:40px}
-.arch{max-width:300px;margin-right:20px}}
+@media(max-width:1250px){
+.hero2-photo{position:relative;width:100%;height:clamp(210px,60vw,430px)}
+.hero2-photo img{object-position:right 35%;-webkit-mask-image:linear-gradient(to bottom,#000 65%,transparent);mask-image:linear-gradient(to bottom,#000 65%,transparent)}
+.vid{left:20px;bottom:30px}.hero2-in{min-height:0;padding-top:8px;padding-bottom:40px}}
+@media(max-width:860px){.arch{max-width:300px;margin-right:20px}}
 
 .who{padding-top:108px;padding-bottom:108px}
 .who-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(48px,8vw,128px);align-items:start}
